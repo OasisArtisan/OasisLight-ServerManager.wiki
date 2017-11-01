@@ -29,5 +29,7 @@ Note: quiting the manager does not stop any servers. it simply stops all the ser
 And you're all set you can open the server's control menu using `open servername` from the main menu and `start` the server from the control menu.
 To open the server's console open a new terminal and type `screen -x servername`.
 
+An important thing to note is that the manager was initially made to be used linked to a monitoring plugin. Therefore i recommend linking all of your servers by [following this guide](https://github.com/OasisArtisan/OasisLight-ServerManager/wiki/Linking-Servers).
+
 ## Supported platforms
 - All linux distributions that have the 4 prerequisites installed.
