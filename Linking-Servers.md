@@ -2,7 +2,7 @@ Linking servers means using a monitoring plugin with your servers to send inform
 ## Why bother linking?
 - The manager was initially made to be used with servers linked to monitoring plugins so it is recommended to get the best out of your manager's features.
 - Linking allows you to know when the server has actually finished loading and is ready to take players. Without it the server will be online according to the manager as soon as the process starts
-- Linking allows you to detect unresponsive states of your servers. If your server's process is running and its stuck in an infinite loop or it has stopped functioning properly, the manager will not be able to recognize that malfunction without linking.
+- Linking allows you to detect unresponsive states of your servers. If your server's process is running and its stuck in an infinite loop or it has stopped functioning properly the manager will not be able to recognize that malfunction without linking.
 - Linking allows monitoring plugins to send usage data like TPS, RAM, CPU, online players, or anything that the plugin sends the manager will receive and display in your monitor screen. (The messages depend on the monitoring plugin used)
 
 ## How do i link?
@@ -23,10 +23,10 @@ More plugins for different server types will be made in the future.
 [Download here]()
 
 ## For developers
-If you are a developer, feel free to make your own monitoring plugin that sends your own customized messages to be displayed in the manager as it is extremely easy to make as long as you know how to write to a file and schedule a repeating task.
+If you are a developer feel free to make your own monitoring plugin that sends your own customized messages to be displayed in the manager as it is extremely easy to make as long as you know how to write to a file and schedule a repeating task.
 
 ### How it works
-A monitoring plugin sends information periodically to the manager through writing a simple text file which we will call the monitor data file. For the manager to read this information, 3 conditions must be met:
+A monitoring plugin sends information periodically to the manager through writing a simple text file which we will call the monitor data file. For the manager to read this information three conditions must be met:
 - The file must be named `servername.monitordata` 
 - The file must exist in the Communication's directory this can be changed in the manager's settings.
 - The text file's layout should be as follows 
