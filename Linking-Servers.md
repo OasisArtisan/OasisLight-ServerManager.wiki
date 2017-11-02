@@ -7,7 +7,7 @@ Linking servers means using a monitoring plugin with your servers to send inform
 
 ## How do i link?
 Each monitor plugin has its own instructions on how to point it to write to the monitor folder.
-After setting up the monitor data file, simply go the server's settings and use `link` the manager will then attempt to locate the monitor data file and start reading from it.
+After setting up the monitor data file simply go the server's settings and use `link` the manager will then attempt to locate the monitor data file and start reading from it.
 ## Available monitoring plugins
 More plugins for different server types will be made in the future.
 ### SMMonitor 
