@@ -28,7 +28,7 @@ If you are a developer, feel free to make your own monitoring plugin that sends 
 ### How it works
 A monitoring plugin sends information periodically to the manager through writing a simple text file which we will call the monitor data file. for the manager to read this information, 3 conditions must be met:
 - The file must be named `servername.monitordata` 
-- The file must exist in the SMMonitorData folder that is created when first starting the manager.
+- The file must exist in the Communication's directory this can be changed in the manager's settings.
 - The text file's layout should be as follows 
   1. The first line only has one long number specifying the interval between your plugin's writing. This is used to determine unresponsive states since if a server fail's to send information within 2 or 3 intervals the server is considered NOTRESPONDING.
   2. The second line only has one long number that is obtained by calling `System.currentTimeMillis()`. this will signify the exact time of which the writing was done
