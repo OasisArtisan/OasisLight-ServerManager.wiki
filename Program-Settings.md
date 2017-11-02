@@ -10,7 +10,7 @@ Self explanatory.
 When inside the monitor screen. Background messages may still be sent to you. this specifies how long these messages will stay in the monitor before clearing.
 ### (5) Command scheduler task interval
 There is no need for you to change this. it was mainly added for testing.
-### (6)
+### (6) Use colors in console
 Self explanatory.
 ### (7) Clear console when opening a new menu.
 When opening a new menu your screen is cleared by default. If you want a console like experience where you can scroll back and see all your commands you can set this to false.
