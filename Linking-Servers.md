@@ -30,7 +30,7 @@ A monitoring plugin sends information periodically to the manager through writin
 - The file must be named `servername.monitordata` 
 - The file must exist in the Communication's directory this can be changed in the manager's settings.
 - The text file's layout should be as follows 
-  1. The first line only has one long number specifying the interval between your plugin's writing. This is used to determine unresponsive states since if a server fail's to send information within 2 or 3 intervals the server is considered NOTRESPONDING.
+  1. The first line only has one long number specifying the interval between your plugin's writing. This is used to determine unresponsive states since if a server fails to send information within 2 or 3 intervals the server is considered NOTRESPONDING.
   2. The second line only has one long number that is obtained by calling `System.currentTimeMillis()`. This will signify the exact time of which the writing was done
   3. After the second line you are absolutely free to add as many lines and as many custom usage messages as you like. The manager will read them all and display them line by line in the monitor screen.
 
