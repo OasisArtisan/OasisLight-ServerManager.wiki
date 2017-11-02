@@ -9,8 +9,11 @@ You can type null to store the backups in the server's jar directory.
 When backing up, the manager will look for any old backups of the same profile in the specified directory. If an old backup is found the manager will then sync with the old backup only copying and deleting changed files. This saves a lot of resources since unchanged files are not recopied over. The manager then renames the old backup file to indicate the new date of that backup.
 ### Exclude and Include arguments
 This is a powerful tool to customize what gets copied.
+
 The include arguments list works as a whitelist. meaning when you add arguments to it, Only the files that match your expressions are included.
+
 The exclude arguments list works as a blacklist. meaning everything is included except for the files that match your expressions.
+
 The excluding arguments are executed before the including arguments there for if there are conflicting rules the exclusion will always win.
 
 **Examples:**
