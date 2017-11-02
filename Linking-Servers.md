@@ -37,4 +37,4 @@ A monitoring plugin sends information periodically to the manager through writin
 So simply have your plugin run a repeating task that writes to a file with the specifications above and you're all set.
 Don't forget to message me so i can add your plugin to the list above for all to benefit 👍 .
 
-For more information on how to make your own [contact me on discord](https://discord.gg/cHFMXGz).
+For more information on how to make your own [contact me on discord](https://discord.gg/FejR9tv).
