@@ -21,4 +21,18 @@ More plugins for different plugins will be made in the future.
 
 [Download here]()
 
-If you are a developer, feel free to make your own monitoring plugin that sends your own customized messages to be displayed in the manager as it is extremely easy to make as long as you know how to write to a file and schedule a repeating task. For information on how to make your own [contact me on discord](https://discord.gg/cHFMXGz).
+## For developers
+If you are a developer, feel free to make your own monitoring plugin that sends your own customized messages to be displayed in the manager as it is extremely easy to make as long as you know how to write to a file and schedule a repeating task.
+
+### How it works
+A monitoring plugin sends information periodically to the manager through writing a simple text file which we will call the monitor data file. for the manager to read this information, 3 conditions must be met:
+- The file must be named `servername.monitordata` 
+- The file must exist in the SMMonitorData folder that is created when first starting the manager.
+- The text file's layout should be as follows 
+  1. The first line only has one long number specifying the interval between your plugin's writing. This is used to determine unresponsive states since if a server fail's to send information within 2 or 3 intervals the server is considered NOTRESPONDING.
+  2. The second line only has one long number that is obtained by calling `System.currentTimeMillis()`. this will signify the exact time of which the writing was done
+  3. After the second line you are absolutely free to add as many lines and as many custom usage messages as you like. The manager will read them all and display them line by line in the monitor screen.
+
+So simply have your plugin run a repeating task that writes to a file with the specifications above and you're all set.
+
+For more information on how to make your own [contact me on discord](https://discord.gg/cHFMXGz).
