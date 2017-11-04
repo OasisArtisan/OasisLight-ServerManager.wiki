@@ -16,11 +16,10 @@ More plugins for different server types will be made in the future.
 **Platform:** Spigot servers.
 
 #### Key features:
-- 
--
--
+- Light weight
+- Displays RAM, TPS, CPU, and Online players
 
-[Download here]()
+[Download here](https://www.spigotmc.org/resources/oasislight-server-monitor.49156/)
 
 ## For developers
 If you are a developer feel free to make your own monitoring plugin that sends your own customized messages to be displayed in the manager as it is extremely easy to make as long as you know how to write to a file and schedule a repeating task.
