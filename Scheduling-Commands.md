@@ -5,4 +5,4 @@ when in the menu type `add` to add your first timed command.
 All of the commands in a server's control panel can be scheduled. `start`, `stop`, `kill`, `restart`, `send`, or `backup`.
 
 ### Acceptable time formats
-When prompted for the time to execute type `help` to see acceptable timed commands.
+When prompted for the time to execute type `help` to see acceptable time formats.
